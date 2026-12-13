@@ -119,3 +119,7 @@ reference-finder/
 └── tests/
     └── test_reference_finder.py      # Offline `unittest` suite using `httpx.MockTransport` and synthetic images
 ```
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
