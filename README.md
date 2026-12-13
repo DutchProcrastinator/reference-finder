@@ -96,7 +96,7 @@ python3 -m unittest discover -s tests -v
 ## Architecture Map
 
 ```text
-ReferenceFinder/
+reference-finder/
 ├── AGENTS.md                         # Auto-loaded agent rules, coding standards, and continuity protocol
 ├── README.md                         # Project overview, setup/CLI usage, and architecture map
 ├── TASKS.md                          # Live work tracker (focus, next steps, bugs, recently completed)
