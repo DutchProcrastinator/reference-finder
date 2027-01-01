@@ -18,3 +18,6 @@ Updated: 2026-12-11 · Branch: `main`
   1. `reference_finder/downloader.py` — `_download_headers_for_url`.
   2. `reference_finder/describer.py` — `generate_subject_spec`.
   3. `reference_finder/search.py` — `_booru_tag_attempts` and `NSFW_ILLUSTRATED_BACKENDS`.
+
+## CI
+- 2027-01-01: Python tests run on every push and pull request (`.github/workflows/test.yml`, shared workflow).

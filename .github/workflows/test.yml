@@ -1,0 +1,12 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    uses: DutchProcrastinator/workflows/.github/workflows/python-test.yml@v1
+    with:
+      test-directory: tests
+      pip-install: "-r requirements.txt"
